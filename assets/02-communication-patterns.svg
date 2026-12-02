@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1180" viewBox="0 0 1400 1180" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to communicate</title><desc id="desc">Three sequence diagrams compare topics, services and actions. Topics stream samples from publisher to subscriber. Services send a client request and a server response. Actions exchange a goal, feedback, an optional cancellation request, and an eventual result.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1400" height="1180" rx="0" fill="#F7F9FB" stroke="none" stroke-width="2"/>
+<text x="60" y="53" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">ROS 2 FOR PROGRAMMERS  /  FIGURE 2</text>
+<text x="60" y="110" fill="#172C43" font-size="42" font-weight="bold" text-anchor="start">Three ways to communicate</text>
+<text x="60" y="153" fill="#53667A" font-size="25" font-weight="normal" text-anchor="start">Choose the interaction that matches the job. Time moves downward within each example.</text>
+<rect x="60" y="195" width="1280" height="240" rx="18" fill="white" stroke="#D6DFE7" stroke-width="2"/>
+<text x="88" y="245" fill="#17659E" font-size="34" font-weight="bold" text-anchor="start">Topic</text>
+<text x="88" y="285" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">A stream of messages</text>
+<text x="88" y="407" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Example: laser scans</text>
+<text x="600" y="237" fill="#172C43" font-size="26" font-weight="bold" text-anchor="middle">Publisher</text>
+<text x="1210" y="237" fill="#172C43" font-size="26" font-weight="bold" text-anchor="middle">Subscriber</text>
+<polyline points="600,259 600,411" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polyline points="1210,259 1210,411" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polyline points="600,292 1210,292" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1210,292 1197.0,286.0 1197.0,298.0" fill="#17659E"/>
+<text x="905" y="280" fill="#17659E" font-size="24" font-weight="normal" text-anchor="middle">sample 1</text>
+<polyline points="600,348 1210,348" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1210,348 1197.0,342.0 1197.0,354.0" fill="#17659E"/>
+<text x="905" y="336" fill="#17659E" font-size="24" font-weight="normal" text-anchor="middle">sample 2</text>
+<polyline points="600,404 1210,404" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1210,404 1197.0,398.0 1197.0,410.0" fill="#17659E"/>
+<text x="905" y="392" fill="#17659E" font-size="24" font-weight="normal" text-anchor="middle">sample 3</text>
+<rect x="60" y="465" width="1280" height="230" rx="18" fill="white" stroke="#D6DFE7" stroke-width="2"/>
+<text x="88" y="515" fill="#AA5716" font-size="34" font-weight="bold" text-anchor="start">Service</text>
+<text x="88" y="555" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">A short request</text>
+<text x="88" y="589" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">and a response</text>
+<text x="88" y="667" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Example: query a setting</text>
+<text x="600" y="507" fill="#172C43" font-size="26" font-weight="bold" text-anchor="middle">Client</text>
+<text x="1210" y="507" fill="#172C43" font-size="26" font-weight="bold" text-anchor="middle">Server</text>
+<polyline points="600,529 600,671" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polyline points="1210,529 1210,671" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polyline points="600,568 1210,568" fill="none" stroke="#AA5716" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1210,568 1197.0,562.0 1197.0,574.0" fill="#AA5716"/>
+<text x="905" y="556" fill="#AA5716" font-size="24" font-weight="normal" text-anchor="middle">request</text>
+<polyline points="1210,649 600,649" fill="none" stroke="#AA5716" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,649 613.0,655.0 613.0,643.0" fill="#AA5716"/>
+<text x="905" y="637" fill="#AA5716" font-size="24" font-weight="normal" text-anchor="middle">response</text>
+<rect x="60" y="725" width="1280" height="355" rx="18" fill="white" stroke="#D6DFE7" stroke-width="2"/>
+<text x="88" y="775" fill="#7952AD" font-size="34" font-weight="bold" text-anchor="start">Action</text>
+<text x="88" y="815" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">A goal with feedback</text>
+<text x="88" y="849" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">and a final outcome</text>
+<text x="88" y="1052" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Example: navigate to a goal</text>
+<text x="600" y="767" fill="#172C43" font-size="26" font-weight="bold" text-anchor="middle">Client</text>
+<text x="1210" y="767" fill="#172C43" font-size="26" font-weight="bold" text-anchor="middle">Server</text>
+<polyline points="600,789 600,1056" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polyline points="1210,789 1210,1056" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polyline points="600,825 1210,825" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1210,825 1197.0,819.0 1197.0,831.0" fill="#7952AD"/>
+<text x="905" y="813" fill="#7952AD" font-size="24" font-weight="normal" text-anchor="middle">goal</text>
+<polyline points="1210,890 600,890" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,890 613.0,896.0 613.0,884.0" fill="#7952AD"/>
+<text x="905" y="878" fill="#7952AD" font-size="24" font-weight="normal" text-anchor="middle">feedback (repeated)</text>
+<polyline points="600,955 1210,955" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polygon points="1210,955 1197.0,949.0 1197.0,961.0" fill="#7952AD"/>
+<text x="905" y="943" fill="#7952AD" font-size="24" font-weight="normal" text-anchor="middle">optional cancellation request</text>
+<polyline points="1210,1033 600,1033" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="600,1033 613.0,1039.0 613.0,1027.0" fill="#7952AD"/>
+<text x="905" y="1021" fill="#7952AD" font-size="24" font-weight="normal" text-anchor="middle">result / cancellation outcome</text>
+<polyline points="60,1107 1340,1107" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="1146" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">The action example shows an optional cancellation branch; accepting a goal or cancellation is server-controlled.</text>
+</g></svg>

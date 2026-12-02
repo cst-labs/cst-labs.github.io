@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
+<title id="title">Navigation works through feedback</title><desc id="desc">A destination feeds a planner. A path or trajectory goes to a navigation controller, which sends commands through base control and hardware interfaces to a robot in its environment. Sensors and drivers supply observations to perception and state estimation. State and obstacle estimates feed planning and control, closing the loop.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1400" height="1100" rx="0" fill="#F7F9FB" stroke="none" stroke-width="2"/>
+<text x="60" y="53" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">ROS 2 FOR PROGRAMMERS  /  FIGURE 5</text>
+<text x="60" y="110" fill="#172C43" font-size="42" font-weight="bold" text-anchor="start">Navigation works through feedback</text>
+<text x="60" y="153" fill="#53667A" font-size="25" font-weight="normal" text-anchor="start">Planning chooses a route; control repeatedly responds to the robot’s measured situation.</text>
+<rect x="60" y="195" width="1280" height="83" rx="18" fill="#F3EFFA" stroke="#D6DFE7" stroke-width="2"/>
+<text x="90" y="247" fill="#7952AD" font-size="29" font-weight="bold" text-anchor="start">Navigation goal</text>
+<text x="420" y="247" fill="#53667A" font-size="26" font-weight="normal" text-anchor="start">A destination requested through an action</text>
+<polyline points="220,278 220,375" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,375 226.0,362.0 214.0,362.0" fill="#7952AD"/>
+<rect x="60" y="375" width="320" height="150" rx="18" fill="#E9F6F2" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="60" y="395" width="5" height="110" rx="2" fill="#087C74" stroke="none" stroke-width="2"/>
+<text x="86" y="416" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Planner</text>
+<text x="86" y="454" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Chooses a route</text>
+<rect x="540" y="375" width="320" height="150" rx="18" fill="#E9F6F2" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="540" y="395" width="5" height="110" rx="2" fill="#087C74" stroke="none" stroke-width="2"/>
+<text x="566" y="416" fill="#172C43" font-size="28" font-weight="bold" text-anchor="start">Navigation control</text>
+<text x="566" y="454" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Follows desired motion</text>
+<rect x="1020" y="375" width="320" height="150" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="1020" y="395" width="5" height="110" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="1046" y="416" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Base control</text>
+<text x="1046" y="454" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">+ hardware interfaces</text>
+<polyline points="380,450 540,450" fill="none" stroke="#087C74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540,450 527.0,444.0 527.0,456.0" fill="#087C74"/>
+<text x="460" y="403" fill="#087C74" font-size="23" font-weight="normal" text-anchor="middle">path /</text>
+<text x="460" y="431" fill="#087C74" font-size="23" font-weight="normal" text-anchor="middle">trajectory</text>
+<polyline points="860,450 1020,450" fill="none" stroke="#087C74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1020,450 1007.0,444.0 1007.0,456.0" fill="#087C74"/>
+<text x="940" y="429" fill="#087C74" font-size="23" font-weight="normal" text-anchor="middle">commands</text>
+<polyline points="1180,525 1180,735" fill="none" stroke="#AA5716" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1180,735 1186.0,722.0 1174.0,722.0" fill="#AA5716"/>
+<text x="1210" y="618" fill="#AA5716" font-size="24" font-weight="normal" text-anchor="start">physical</text>
+<text x="1210" y="652" fill="#AA5716" font-size="24" font-weight="normal" text-anchor="start">movement</text>
+<rect x="1020" y="735" width="320" height="150" rx="18" fill="#FCF2E7" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="1020" y="755" width="5" height="110" rx="2" fill="#AA5716" stroke="none" stroke-width="2"/>
+<text x="1046" y="776" fill="#172C43" font-size="28" font-weight="bold" text-anchor="start">Robot + world</text>
+<text x="1046" y="814" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Motion and interaction</text>
+<rect x="540" y="735" width="320" height="150" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="540" y="755" width="5" height="110" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="566" y="776" fill="#172C43" font-size="28" font-weight="bold" text-anchor="start">Sensors + drivers</text>
+<text x="566" y="814" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Acquire observations</text>
+<rect x="60" y="735" width="320" height="150" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="60" y="755" width="5" height="110" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="86" y="776" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Perception</text>
+<text x="86" y="814" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">+ state estimation</text>
+<polyline points="1020,810 860,810" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="860,810 873.0,816.0 873.0,804.0" fill="#17659E"/>
+<text x="940" y="789" fill="#17659E" font-size="22" font-weight="normal" text-anchor="middle">observations</text>
+<polyline points="540,810 380,810" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,810 393.0,816.0 393.0,804.0" fill="#17659E"/>
+<text x="460" y="763" fill="#17659E" font-size="22" font-weight="normal" text-anchor="middle">timestamped</text>
+<text x="460" y="791" fill="#17659E" font-size="22" font-weight="normal" text-anchor="middle">sensor data</text>
+<polyline points="220,735 220,525" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,525 214.0,538.0 226.0,538.0" fill="#17659E"/>
+<text x="90" y="612" fill="#17659E" font-size="24" font-weight="normal" text-anchor="start">state /</text>
+<text x="90" y="646" fill="#17659E" font-size="24" font-weight="normal" text-anchor="start">obstacles</text>
+<polyline points="330,735 330,625 700,625 700,525" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="700,525 694.0,538.0 706.0,538.0" fill="#17659E"/>
+<text x="535" y="604" fill="#17659E" font-size="24" font-weight="normal" text-anchor="middle">state / obstacles</text>
+<rect x="60" y="930" width="1280" height="55" rx="18" fill="white" stroke="#D6DFE7" stroke-width="2"/>
+<text x="700" y="966" fill="#53667A" font-size="25" font-weight="normal" text-anchor="middle">Frames + timestamps let components interpret data consistently throughout the loop.</text>
+<polyline points="60,1027 1340,1027" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="1066" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Conceptual architecture. Components run concurrently; individual subsystems can contain additional feedback loops.</text>
+</g></svg>

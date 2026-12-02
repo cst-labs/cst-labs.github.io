@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="890" viewBox="0 0 1400 890" role="img" aria-labelledby="title desc">
+<title id="title">One application, different backends</title><desc id="desc">A ROS 2 application for perception, estimation, planning and control can connect either to physical hardware through drivers or to a simulator through an integration. Both paths exchange sensor observations upward and commands downward. A simulated backend models physics and sensors; interface compatibility alone does not establish physical accuracy.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1400" height="890" rx="0" fill="#F7F9FB" stroke="none" stroke-width="2"/>
+<text x="60" y="53" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">ROS 2 FOR PROGRAMMERS  /  FIGURE 6</text>
+<text x="60" y="110" fill="#172C43" font-size="42" font-weight="bold" text-anchor="start">One application, different backends</text>
+<text x="60" y="153" fill="#53667A" font-size="25" font-weight="normal" text-anchor="start">Suitable drivers or bridges let ROS 2 software interact with a real or simulated robot.</text>
+<rect x="60" y="210" width="1280" height="135" rx="18" fill="#E9F6F2" stroke="#087C74" stroke-width="2"/>
+<text x="700" y="265" fill="#172C43" font-size="35" font-weight="bold" text-anchor="middle">ROS 2 application</text>
+<text x="700" y="310" fill="#53667A" font-size="28" font-weight="normal" text-anchor="middle">Perception · estimation · planning · control</text>
+<polyline points="230,565 230,345" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="230,345 224.0,358.0 236.0,358.0" fill="#17659E"/>
+<polyline points="500,345 500,565" fill="none" stroke="#AA5716" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,565 506.0,552.0 494.0,552.0" fill="#AA5716"/>
+<text x="205" y="445" fill="#17659E" font-size="25" font-weight="normal" text-anchor="end">sensor</text>
+<text x="205" y="479" fill="#17659E" font-size="25" font-weight="normal" text-anchor="end">data</text>
+<text x="530" y="460" fill="#AA5716" font-size="24" font-weight="normal" text-anchor="start">commands</text>
+<polyline points="910,565 910,345" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="910,345 904.0,358.0 916.0,358.0" fill="#17659E"/>
+<polyline points="1180,345 1180,565" fill="none" stroke="#AA5716" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1180,565 1186.0,552.0 1174.0,552.0" fill="#AA5716"/>
+<text x="885" y="445" fill="#17659E" font-size="25" font-weight="normal" text-anchor="end">sensor</text>
+<text x="885" y="479" fill="#17659E" font-size="25" font-weight="normal" text-anchor="end">data</text>
+<text x="1210" y="460" fill="#AA5716" font-size="24" font-weight="normal" text-anchor="start">commands</text>
+<rect x="60" y="565" width="600" height="205" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="60" y="585" width="5" height="165" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="86" y="597" fill="#17659E" font-size="17" font-weight="bold" text-anchor="start">REAL BACKEND</text>
+<text x="86" y="639" fill="#172C43" font-size="32" font-weight="bold" text-anchor="start">Physical robot</text>
+<text x="86" y="677" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Sensors and actuators</text>
+<text x="86" y="709" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Connected through hardware drivers</text>
+<rect x="740" y="565" width="600" height="205" rx="18" fill="#F3EFFA" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="740" y="585" width="5" height="165" rx="2" fill="#7952AD" stroke="none" stroke-width="2"/>
+<text x="766" y="597" fill="#7952AD" font-size="17" font-weight="bold" text-anchor="start">SIMULATED BACKEND</text>
+<text x="766" y="639" fill="#172C43" font-size="32" font-weight="bold" text-anchor="start">Simulated robot</text>
+<text x="766" y="677" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Physics and sensor simulation</text>
+<text x="766" y="709" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Gazebo · MuJoCo · Isaac Sim</text>
+<polyline points="60,817 1340,817" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="856" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">The ROS-facing interfaces can be similar. Calibration, timing, contact, and sensing can still differ.</text>
+</g></svg>

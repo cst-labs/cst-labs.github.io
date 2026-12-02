@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="830" viewBox="0 0 1400 830" role="img" aria-labelledby="title desc">
+<title id="title">A robot is a network of components</title><desc id="desc">A laser driver publishes scans to navigation and RViz. A state estimator sends pose and velocity to navigation. A task manager exchanges action goals, feedback and results with navigation, which publishes velocity commands to a base controller. Navigation represents several nodes.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1400" height="830" rx="0" fill="#F7F9FB" stroke="none" stroke-width="2"/>
+<text x="60" y="53" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">ROS 2 FOR PROGRAMMERS  /  FIGURE 1</text>
+<text x="60" y="110" fill="#172C43" font-size="42" font-weight="bold" text-anchor="start">A robot is a network of components</text>
+<text x="60" y="153" fill="#53667A" font-size="25" font-weight="normal" text-anchor="start">The ROS graph describes communication; process and machine boundaries are separate choices.</text>
+<rect x="60" y="235" width="320" height="136" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="60" y="255" width="5" height="96" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="86" y="276" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Laser driver</text>
+<text x="86" y="314" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Publishes measurements</text>
+<rect x="540" y="235" width="320" height="136" rx="18" fill="#E9F6F2" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="540" y="255" width="5" height="96" rx="2" fill="#087C74" stroke="none" stroke-width="2"/>
+<text x="566" y="276" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Navigation</text>
+<text x="566" y="314" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Contains several nodes</text>
+<rect x="1020" y="235" width="320" height="136" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="1020" y="255" width="5" height="96" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="1046" y="276" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Base controller</text>
+<text x="1046" y="314" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Turns commands</text>
+<text x="1046" y="346" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">into motion</text>
+<rect x="60" y="570" width="320" height="136" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="60" y="590" width="5" height="96" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="86" y="611" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">RViz 2</text>
+<text x="86" y="649" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Visualizes observations</text>
+<rect x="540" y="570" width="320" height="136" rx="18" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="540" y="590" width="5" height="96" rx="2" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="566" y="611" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">State estimator</text>
+<text x="566" y="649" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Estimates pose</text>
+<text x="566" y="681" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">and velocity</text>
+<rect x="1020" y="570" width="320" height="136" rx="18" fill="#F3EFFA" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="1020" y="590" width="5" height="96" rx="2" fill="#7952AD" stroke="none" stroke-width="2"/>
+<text x="1046" y="611" fill="#172C43" font-size="29" font-weight="bold" text-anchor="start">Task manager</text>
+<text x="1046" y="649" fill="#53667A" font-size="24" font-weight="normal" text-anchor="start">Requests a destination</text>
+<polyline points="380,283 540,283" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540,283 527.0,277.0 527.0,289.0" fill="#17659E"/>
+<text x="460" y="260" fill="#17659E" font-size="25" font-weight="normal" text-anchor="middle">/scan</text>
+<polyline points="860,283 1020,283" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1020,283 1007.0,277.0 1007.0,289.0" fill="#17659E"/>
+<text x="940" y="260" fill="#17659E" font-size="25" font-weight="normal" text-anchor="middle">/cmd_vel</text>
+<polyline points="220,371 220,570" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="220,570 226.0,557.0 214.0,557.0" fill="#17659E"/>
+<text x="250" y="464" fill="#17659E" font-size="25" font-weight="normal" text-anchor="start">/scan</text>
+<text x="250" y="498" fill="#17659E" font-size="25" font-weight="normal" text-anchor="start">topic</text>
+<polyline points="700,570 700,371" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="700,371 694.0,384.0 706.0,384.0" fill="#17659E"/>
+<text x="735" y="464" fill="#17659E" font-size="25" font-weight="normal" text-anchor="start">state</text>
+<text x="735" y="498" fill="#17659E" font-size="25" font-weight="normal" text-anchor="start">topic</text>
+<polyline points="1180,570 1180,455 930,455 930,334 860,334" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="860,334 873.0,340.0 873.0,328.0" fill="#7952AD"/>
+<polygon points="1180,570 1186.0,557.0 1174.0,557.0" fill="#7952AD"/>
+<text x="1135" y="423" fill="#7952AD" font-size="25" font-weight="normal" text-anchor="middle">navigation action</text>
+<text x="60" y="208" fill="#17659E" font-size="18" font-weight="bold" text-anchor="start">OBSERVATIONS</text>
+<text x="540" y="208" fill="#087C74" font-size="18" font-weight="bold" text-anchor="start">DECISIONS</text>
+<text x="1020" y="208" fill="#17659E" font-size="18" font-weight="bold" text-anchor="start">MOVEMENT</text>
+<polyline points="60,757 1340,757" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="796" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Simplified graph. Blue arrows carry topic data; purple arrows represent an action exchange.</text>
+</g></svg>

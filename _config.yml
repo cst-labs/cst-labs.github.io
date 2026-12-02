@@ -1,0 +1,6 @@
+theme: jekyll-theme-minimal
+title: Blog
+description: Writings on robotics and software.
+url: "https://cst-labs.github.io"
+baseurl: ""
+markdown: kramdown

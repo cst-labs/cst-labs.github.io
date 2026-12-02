@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="0 0 1400 1020" role="img" aria-labelledby="title desc">
+<title id="title">Frames give measurements a reference</title><desc id="desc">A top-down robot sketch shows an obstacle measured relative to the laser frame and a separate map reference. A neighboring transform tree relates map to odom through localization, odom to base_link through odometry, and base_link to laser_frame through mount calibration. Arrows in the tree mean parent to child frame, not messages.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1400" height="1020" rx="0" fill="#F7F9FB" stroke="none" stroke-width="2"/>
+<text x="60" y="53" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">ROS 2 FOR PROGRAMMERS  /  FIGURE 4</text>
+<text x="60" y="110" fill="#172C43" font-size="42" font-weight="bold" text-anchor="start">Frames give measurements a reference</text>
+<text x="60" y="153" fill="#53667A" font-size="25" font-weight="normal" text-anchor="start">A sensor observation becomes useful when its frame and measurement time are known.</text>
+<rect x="60" y="200" width="720" height="660" rx="18" fill="white" stroke="#D6DFE7" stroke-width="2"/>
+<rect x="810" y="200" width="530" height="660" rx="18" fill="white" stroke="#D6DFE7" stroke-width="2"/>
+<text x="90" y="247" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">PHYSICAL VIEW</text>
+<text x="840" y="247" fill="#087C74" font-size="19" font-weight="bold" text-anchor="start">TRANSFORM TREE</text>
+<polyline points="110,290 110,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,290 170,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230,290 230,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,290 290,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,290 350,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="410,290 410,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,290 470,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="530,290 530,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,290 590,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="650,290 650,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="710,290 710,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,300 750,300" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,360 750,360" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,420 750,420" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,480 750,480" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,540 750,540" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,600 750,600" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,660 750,660" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,720 750,720" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,780 750,780" fill="none" stroke="#E9EEF2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,742 295,742" fill="none" stroke="#087C74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="295,742 282.0,736.0 282.0,748.0" fill="#087C74"/>
+<polyline points="150,742 150,610" fill="none" stroke="#087C74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,610 144.0,623.0 156.0,623.0" fill="#087C74"/>
+<circle cx="150" cy="742" r="5" fill="#087C74" stroke="none" stroke-width="2"/>
+<text x="150" y="802" fill="#087C74" font-size="25" font-weight="normal" text-anchor="start">map origin</text>
+<text x="309" y="751" fill="#087C74" font-size="24" font-weight="normal" text-anchor="start">x</text>
+<text x="143" y="595" fill="#087C74" font-size="24" font-weight="normal" text-anchor="start">y</text>
+<rect x="310" y="470" width="270" height="175" rx="32" fill="#EDF5FC" stroke="#17659E" stroke-width="2"/>
+<rect x="348" y="454" width="65" height="20" rx="5" fill="#172C43" stroke="none" stroke-width="2"/>
+<rect x="348" y="641" width="65" height="20" rx="5" fill="#172C43" stroke="none" stroke-width="2"/>
+<circle cx="515" cy="557" r="17" fill="#7952AD" stroke="none" stroke-width="2"/>
+<polyline points="395,557 475,557" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,557 462.0,551.0 462.0,563.0" fill="#17659E"/>
+<polyline points="395,557 395,491" fill="none" stroke="#17659E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="395,491 389.0,504.0 401.0,504.0" fill="#17659E"/>
+<circle cx="395" cy="557" r="5" fill="#17659E" stroke="none" stroke-width="2"/>
+<text x="445" y="590" fill="#17659E" font-size="23" font-weight="normal" text-anchor="start">x</text>
+<text x="370" y="493" fill="#17659E" font-size="23" font-weight="normal" text-anchor="start">y</text>
+<text x="325" y="614" fill="#17659E" font-size="24" font-weight="normal" text-anchor="start">base_link</text>
+<polyline points="515,579 515,664" fill="none" stroke="#7952AD" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="515" y="701" fill="#7952AD" font-size="25" font-weight="normal" text-anchor="middle">laser_frame</text>
+<polyline points="515,557 671,360" fill="none" stroke="#7952AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 8"/>
+<polygon points="671,360 658.2257459616446,366.4667173870179 667.6333274403587,373.9163758168626" fill="#7952AD"/>
+<circle cx="682" cy="345" r="24" fill="#AA5716" stroke="none" stroke-width="2"/>
+<circle cx="682" cy="345" r="9" fill="#FCF2E7" stroke="none" stroke-width="2"/>
+<text x="602" y="305" fill="#AA5716" font-size="27" font-weight="bold" text-anchor="start">Obstacle</text>
+<text x="350" y="345" fill="#7952AD" font-size="23" font-weight="normal" text-anchor="start">Measurement in</text>
+<text x="350" y="379" fill="#7952AD" font-size="23" font-weight="normal" text-anchor="start">laser_frame</text>
+<text x="90" y="835" fill="#53667A" font-size="22" font-weight="normal" text-anchor="start">Top-down sketch; z points out of the page.</text>
+<rect x="850" y="282" width="450" height="84" rx="12" fill="#E9F6F2" stroke="#D6DFE7" stroke-width="2"/>
+<text x="872" y="315" fill="#087C74" font-size="28" font-weight="bold" text-anchor="start">map</text>
+<text x="872" y="347" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Long-term reference</text>
+<rect x="850" y="423" width="450" height="84" rx="12" fill="#FCF2E7" stroke="#D6DFE7" stroke-width="2"/>
+<text x="872" y="456" fill="#AA5716" font-size="28" font-weight="bold" text-anchor="start">odom</text>
+<text x="872" y="488" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Smooth local reference</text>
+<rect x="850" y="564" width="450" height="84" rx="12" fill="#EDF5FC" stroke="#D6DFE7" stroke-width="2"/>
+<text x="872" y="597" fill="#17659E" font-size="28" font-weight="bold" text-anchor="start">base_link</text>
+<text x="872" y="629" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Attached to the base</text>
+<rect x="850" y="705" width="450" height="84" rx="12" fill="#F3EFFA" stroke="#D6DFE7" stroke-width="2"/>
+<text x="872" y="738" fill="#7952AD" font-size="28" font-weight="bold" text-anchor="start">laser_frame</text>
+<text x="872" y="770" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">Attached to the sensor</text>
+<polyline points="885,366 885,423" fill="none" stroke="#172C43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="885,423 891.0,410.0 879.0,410.0" fill="#172C43"/>
+<text x="912" y="402.5" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">localization correction</text>
+<polyline points="885,507 885,564" fill="none" stroke="#172C43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="885,564 891.0,551.0 879.0,551.0" fill="#172C43"/>
+<text x="912" y="543.5" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">odometry estimate</text>
+<polyline points="885,648 885,705" fill="none" stroke="#172C43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="885,705 891.0,692.0 879.0,692.0" fill="#172C43"/>
+<text x="912" y="684.5" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">fixed mount calibration</text>
+<text x="840" y="823" fill="#53667A" font-size="22" font-weight="normal" text-anchor="start">Tree arrows mean parent → child frames.</text>
+<polyline points="60,947 1340,947" fill="none" stroke="#D6DFE7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="986" fill="#53667A" font-size="23" font-weight="normal" text-anchor="start">tf2 combines available transforms at the requested time. Drivers, models, and estimators supply the transforms.</text>
+</g></svg>
